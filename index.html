@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0e0b14" />
+  <meta name="description" content="Um jogo de conversas de vulnerabilidade para jogar sozinho ou passando o celular entre amigos." />
+  <title>Confessions Game</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <span class="counter" id="counter" aria-live="polite">0 perguntas</span>
+      <button class="reset-btn" id="resetBtn" type="button" aria-label="Reiniciar sessão">reiniciar</button>
+    </header>
+
+    <section class="stage" id="stage">
+      <div class="category" id="category" aria-live="polite">
+        <span class="dice" id="dice" aria-hidden="true">🎲</span>
+        <span class="category-label" id="categoryLabel">Pronto?</span>
+      </div>
+
+      <p class="question" id="question">
+        Toque em <strong>Rolar o dado</strong> pra começar. Fale de verdade — ou passe o celular pra quem tiver coragem.
+      </p>
+
+      <p class="notice" id="notice" role="status" aria-live="polite"></p>
+    </section>
+
+    <footer class="controls">
+      <button class="btn btn-primary" id="rollBtn" type="button">Rolar o dado</button>
+      <button class="btn btn-ghost" id="passBtn" type="button" disabled>Passo</button>
+    </footer>
+  </main>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
